@@ -1,3 +1,28 @@
 <resources>
-    <string name="app_name">planapp</string>
+    <string name="app_name">PlanApp</string>
+    <string name="title">Workout plan</string>
+    <string name="today">Today</string>
+    <string name="edit_workout">Edit workout</string>
+    <string name="edit_day">Edit %1$s</string>
+    <string name="weekly_schedule">Weekly schedule</string>
+    <string name="swap">Swap</string>
+    <string name="swap_workouts">Swap workouts</string>
+    <string name="swap_first">Choose the first day.</string>
+    <string name="swap_second">Choose a day to swap workouts with %1$s.</string>
+    <string name="cancel">Cancel</string>
+    <string name="rest_day">Rest day</string>
+    <string name="workouts">Workouts</string>
+    <string name="one_per_line">One workout per line</string>
+    <string name="quick_picks">Quick picks</string>
+    <string name="save_changes">Save changes</string>
+    <string name="move_day">Move %1$s</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="move_top">Move to top</string>
+    <string name="move_bottom">Move to bottom</string>
+    <string name="schedule_hint">Tap a day to edit. Drag the dots to reorder.</string>
+    <plurals name="extra_workouts">
+        <item quantity="one">+%d more workout</item>
+        <item quantity="other">+%d more workouts</item>
+    </plurals>
 </resources>
