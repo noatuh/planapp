@@ -57,7 +57,7 @@ fun LiftSchedule(plan: WeekPlan, today: Calendar, onChange: (WeekPlan) -> Unit) 
                     )
                     Spacer(Modifier.width(11.dp))
                     Text(
-                        stringResource(R.string.title),
+                        stringResource(R.string.app_name),
                         fontSize = 26.sp, fontWeight = FontWeight.Bold, letterSpacing = (-0.8).sp
                     )
                 }

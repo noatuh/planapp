@@ -1,6 +1,5 @@
 <resources>
-    <string name="app_name">PlanApp</string>
-    <string name="title">Workout plan</string>
+    <string name="app_name">Workout Planner</string>
     <string name="today">Today</string>
     <string name="edit_workout">Edit workout</string>
     <string name="edit_day">Edit %1$s</string>
